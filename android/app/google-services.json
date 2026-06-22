@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "935538749133",
+    "project_id": "campussapp-2ffbc",
+    "storage_bucket": "campussapp-2ffbc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:935538749133:android:c1b2405e59877ad3dec384",
+        "android_client_info": {
+          "package_name": "com.example.campus_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA575MiOmu_uUNBxgyG8UNyHC8O2zqMKw8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
